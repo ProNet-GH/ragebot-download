@@ -8,10 +8,11 @@
 Automation for <i>Evony: The King's Return</i> (Evony TKR): rallies, gathering, dailies and events, on one live dashboard.</p>
 
 <p>
-  <a href="https://github.com/ProNet-GH/ragebot-download/releases/latest"><img alt="Latest RagebotAgent version" src="https://img.shields.io/github/v/release/ProNet-GH/ragebot-download?label=RagebotAgent&color=8b5cf6"></a>
-  <a href="https://github.com/ProNet-GH/ragebot-download/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ProNet-GH/ragebot-download/total?color=22d3ee"></a>
-  <img alt="Platform: Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(64--bit)-0078d4">
-  <a href="https://demo.evony-pronet.com"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-open-16a34a"></a>
+  <a href="https://github.com/ProNet-GH/ragebot-download/releases/latest"><img alt="Latest RagebotAgent version" src="https://img.shields.io/github/v/release/ProNet-GH/ragebot-download?label=RagebotAgent&style=flat-square&color=22d3ee"></a>
+  <a href="https://github.com/ProNet-GH/ragebot-download/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ProNet-GH/ragebot-download/total?style=flat-square&color=22d3ee"></a>
+  <img alt="License: all rights reserved" src="https://img.shields.io/badge/license-all%20rights%20reserved-22d3ee?style=flat-square">
+  <img alt="Platform: Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(64--bit)-22d3ee?style=flat-square">
+  <a href="https://demo.evony-pronet.com"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-open-22d3ee?style=flat-square"></a>
 </p>
 
 <p>
@@ -33,11 +34,11 @@ Automation for <i>Evony: The King's Return</i> (Evony TKR): rallies, gathering, 
 
 ---
 
-**Contents:** [What it is](#what-it-is) · [Why use it](#why-use-it) · [Features](#features) · [Screenshots](#screenshots) ·
-[Install](#install) · [How it works](#how-it-works) · [Privacy and security](#privacy-and-security) ·
-[Requirements](#requirements) · [Questions](#questions-and-answers) · [Feedback](#feedback-and-support)
+**Contents:** [What it is](#-what-it-is) · [Why use it](#-why-use-it) · [Features](#-features) · [Screenshots](#-screenshots) ·
+[Install](#-install) · [How it works](#-how-it-works) · [Privacy and security](#-privacy-and-security) ·
+[Requirements](#-requirements) · [Questions](#-questions-and-answers) · [Feedback](#-feedback-and-support)
 
-## What it is
+## 💡 What it is
 
 **Ragebot** is an Evony bot: it automates *Evony: The King's Return* (TKR) on MuMu Player. The **Ragebot Dashboard**
 is the web page where you watch and steer every Ragebot instance, live, from any browser. There are two ways to use it:
@@ -51,7 +52,7 @@ is the web page where you watch and steer every Ragebot instance, live, from any
 This repository is where **RagebotAgent** is published: the small Windows program that connects a PC running Ragebot
 to the dashboard. Prices and the hosting details are on the [website](https://www.evony-pronet.com).
 
-## Why use it
+## 🎯 Why use it
 
 | | Ragebot alone | With the Ragebot Dashboard |
 |---|---|---|
@@ -63,7 +64,7 @@ to the dashboard. Prices and the hosting details are on the [website](https://ww
 | A frozen or crashed game | You find out later | Noticed, and shown on the dashboard |
 | Your PC's health (processor, memory, graphics card, temperatures) | Not built in | On the dashboard, per PC |
 
-## Features
+## ✨ Features
 
 <table>
 <tr>
@@ -114,7 +115,7 @@ to the dashboard. Prices and the hosting details are on the [website](https://ww
 </tr>
 </table>
 
-## Screenshots
+## 📸 Screenshots
 
 <table>
 <tr>
@@ -146,7 +147,7 @@ to the dashboard. Prices and the hosting details are on the [website](https://ww
 Every page of the dashboard is explained, with pictures, on the [website](https://www.evony-pronet.com/pages.html).
 Or open the [live demo](https://demo.evony-pronet.com): the real dashboard, with made-up instances.
 
-## Install
+## ⬇️ Install
 
 RagebotAgent is for running **Ragebot on your own PC**. With Hosting you install nothing.
 
@@ -162,7 +163,7 @@ RagebotAgent is for running **Ragebot on your own PC**. With Hosting you install
    first, then choose **More info → Run anyway**.
 3. Paste the dashboard address and your two keys: the **Dashboard key** we give you, and your **Ragebot key** from
    Ragebot: *Remote Ragebot → Authentication*. The setup shows which PC the key belongs to before anything is saved.
-4. Pick how temperatures are read: **Full**, **Helper only** or **Off** (see [Questions](#questions-and-answers)).
+4. Pick how temperatures are read: **Full**, **Helper only** or **Off** (see [Questions](#-questions-and-answers)).
 5. Done. The agent works in the background, with no window and no icon, and starts with Windows. Your instances
    appear on the dashboard by themselves.
 
@@ -186,7 +187,7 @@ if ("sha256:$((Get-FileHash $f).Hash)" -eq $a.digest) { Start-Process $f } else 
 - **Uninstall:** Windows *Settings → Apps → Installed apps → RagebotAgent → Uninstall*. This also removes its
   scheduled tasks and its firewall rules.
 
-## How it works
+## 🧭 How it works
 
 <p align="center"><img src="docs/images/how-it-works.svg" width="900" alt="Illustration: your Windows PC runs Ragebot and your Evony instances; RagebotAgent reads what Ragebot does and sends it over HTTPS with your key to the Ragebot Dashboard; you watch and steer from a PC, tablet or phone and get alerts on Discord or Pushover"></p>
 
@@ -195,7 +196,7 @@ if ("sha256:$((Get-FileHash $f).Hash)" -eq $a.digest) { Start-Process $f } else 
 - Internet gone for a while? **Nothing is lost**: the agent keeps it and sends it when the internet is back.
 - Dashboard buttons (start, stop, restart, force a routine) go back the same way, only for your own instances.
 
-## Privacy and security
+## 🔒 Privacy and security
 
 - **Never** your personal files, your browsing, or anything outside Ragebot's folders. It never touches the game.
 - PC health is sent with keys and your Windows user name taken out first.
@@ -217,7 +218,7 @@ link above. Found a security problem? Please tell us privately: [SECURITY.md](SE
 
 </details>
 
-## Requirements
+## 🖥️ Requirements
 
 | | |
 |---|---|
@@ -226,7 +227,7 @@ link above. Found a security problem? Please tell us privately: [SECURITY.md](SE
 | Account | A Ragebot Dashboard account and its Dashboard key ([ask here](https://www.evony-pronet.com/own-pc.html)) |
 | Game | *Evony: The King's Return* on MuMu Player, played by Ragebot |
 
-## Questions and answers
+## ❓ Questions and answers
 
 <details>
 <summary><b>Does the agent change anything in the game?</b></summary>
@@ -271,7 +272,7 @@ See [Prices](https://www.evony-pronet.com/prices.html) on the website. The downl
 only with a dashboard account.
 </details>
 
-## Feedback and support
+## 💬 Feedback and support
 
 - 🐞 **Something does not work?** [Report a problem](https://github.com/ProNet-GH/ragebot-download/issues/new?template=bug.yml)
 - 💡 **An idea?** [Ask for something new](https://github.com/ProNet-GH/ragebot-download/issues/new?template=idea.yml)
@@ -283,7 +284,7 @@ What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 ---
 
 <div align="center">
-<sub>Ragebot Dashboard and RagebotAgent · © 2026 · All rights reserved<br>
+<sub>Ragebot Dashboard and RagebotAgent · © 2026 · All rights reserved · Made by <a href="https://github.com/ProNet-GH">ProNet</a><br>
 Evony: The King's Return is a trademark of its owner; this project is not made by or connected to the game's publisher.<br>
 <a href="#ragebot-dashboard--ragebotagent">Back to top ↑</a></sub>
 </div>
