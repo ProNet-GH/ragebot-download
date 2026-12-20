@@ -35,8 +35,8 @@ Automation for <i>Evony: The King's Return</i> (Evony TKR): rallies, gathering, 
 ---
 
 **Contents:** [What it is](#-what-it-is) · [Why use it](#-why-use-it) · [Features](#-features) · [Screenshots](#-screenshots) ·
-[Install](#-install) · [How it works](#-how-it-works) · [Privacy and security](#-privacy-and-security) ·
-[Requirements](#-requirements) · [Questions](#-questions-and-answers) · [Feedback](#-feedback-and-support)
+[Install](#%EF%B8%8F-install) · [How it works](#-how-it-works) · [Privacy and security](#-privacy-and-security) ·
+[Requirements](#%EF%B8%8F-requirements) · [Questions](#-questions-and-answers) · [Feedback](#-feedback-and-support)
 
 ## 💡 What it is
 
