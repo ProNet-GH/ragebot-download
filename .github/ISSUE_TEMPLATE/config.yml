@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/ProNet-GH/ragebot-download/security/advisories/new
+    about: Please report security problems privately, not as an issue.
+  - name: Account or payment question
+    url: https://www.evony-pronet.com/contact
+    about: Questions about your dashboard account or a payment - please use the contact form on the website, not a public issue.

@@ -1,0 +1,41 @@
+name: Report a problem
+description: Report a problem with RagebotAgent or the Ragebot Dashboard
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please leave out private information: your dashboard account, workstation key, PC name and bot instance names. Logs and screenshots can show them.
+        For a question about your account or a payment, use the contact form on the website instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RagebotAgent version
+      description: In Windows Settings > Apps > Installed apps, under RagebotAgent. For example 10.20.4
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you see the problem?
+      options: [RagebotAgent on my PC, The dashboard website, Both, Not sure]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (if you want)
+      description: Start menu > RagebotAgent log. Copy the lines around the problem and remove private names first.
+      render: text
