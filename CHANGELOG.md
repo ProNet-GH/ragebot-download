@@ -2,6 +2,11 @@
 
 Every public version of **RagebotAgent**, newest first. Only the newest version can be downloaded: [download the newest version](https://github.com/ProNet-GH/ragebot-download/releases/latest). Older versions are listed on [Releases](https://github.com/ProNet-GH/ragebot-download/releases) for information only.
 
+## 10.21.0 - 2026-12-24
+
+**Added**
+- The agent has its own logo: on the setup file and in the setup window, in Windows' list of installed apps and in the Start menu. Nothing else changed
+
 ## 10.20.4 - 2026-11-25
 
 **Changed**

@@ -70,8 +70,8 @@ def main():
         this_version = sum(versions.get(newest, {}).values())
 
         write_json(folder / "counts.json", versions)
-        write_json(folder / "total.json", badge("downloads", total))
-        write_json(folder / "latest.json", badge("this version", this_version))
+        write_json(folder / "total.json", badge("total downloads", total))
+        write_json(folder / "latest.json", badge("this version downloads", this_version))
         print(f"total {total}, {newest} {this_version}")
 
         run("git", "add", "counts.json", "total.json", "latest.json", folder=folder)
