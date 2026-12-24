@@ -37,7 +37,8 @@ Automation for <i>Evony: The King's Return</i> (Evony TKR): rallies, gathering, 
 
 **Contents:** [What it is](#-what-it-is) · [Why use it](#-why-use-it) · [Features](#-features) · [Screenshots](#-screenshots) ·
 [Install](#%EF%B8%8F-install) · [How it works](#-how-it-works) · [Privacy and security](#-privacy-and-security) ·
-[Requirements](#%EF%B8%8F-requirements) · [Questions](#-questions-and-answers) · [Feedback](#-feedback-and-support)
+[Requirements](#-requirements) · [Questions](#-questions) · [Feedback](#-feedback) · [Project layout](#%EF%B8%8F-project-layout) ·
+[Changelog](#-changelog) · [License](#-license)
 
 ## 💡 What it is
 
@@ -53,7 +54,7 @@ is the web page where you watch and steer every Ragebot instance, live, from any
 This repository is where **RagebotAgent** is published: the small Windows program that connects a PC running Ragebot
 to the dashboard. Prices and the hosting details are on the [website](https://www.evony-pronet.com).
 
-## 🎯 Why use it
+### 🎯 Why use it
 
 | | Ragebot alone | With the Ragebot Dashboard |
 |---|---|---|
@@ -164,7 +165,7 @@ RagebotAgent is for running **Ragebot on your own PC**. With Hosting you install
    first, then choose **More info → Run anyway**.
 3. Paste the dashboard address and your two keys: the **Dashboard key** we give you, and your **Ragebot key** from
    Ragebot: *Remote Ragebot → Authentication*. The setup shows which PC the key belongs to before anything is saved.
-4. Pick how temperatures are read: **Full**, **Helper only** or **Off** (see [Questions](#-questions-and-answers)).
+4. Pick how temperatures are read: **Full**, **Helper only** or **Off** (see [Questions](#-questions)).
 5. Done. The agent works in the background, with no window and no icon, and starts with Windows. Your instances
    appear on the dashboard by themselves.
 
@@ -188,7 +189,7 @@ if ("sha256:$((Get-FileHash $f).Hash)" -eq $a.digest) { Start-Process $f } else 
 - **Uninstall:** Windows *Settings → Apps → Installed apps → RagebotAgent → Uninstall*. This also removes its
   scheduled tasks and its firewall rules.
 
-## 🧭 How it works
+## 🧩 How it works
 
 <p align="center"><img src="docs/images/how-it-works.svg" width="900" alt="Illustration: your Windows PC runs Ragebot and your Evony instances; RagebotAgent reads what Ragebot does and sends it over HTTPS with your key to the Ragebot Dashboard; you watch and steer from a PC, tablet or phone and get alerts on Discord or Pushover"></p>
 
@@ -219,7 +220,7 @@ link above. Found a security problem? Please tell us privately: [SECURITY.md](SE
 
 </details>
 
-## 🖥️ Requirements
+## 💻 Requirements
 
 | | |
 |---|---|
@@ -228,7 +229,7 @@ link above. Found a security problem? Please tell us privately: [SECURITY.md](SE
 | Account | A Ragebot Dashboard account and its Dashboard key ([ask here](https://www.evony-pronet.com/own-pc.html)) |
 | Game | *Evony: The King's Return* on MuMu Player, played by Ragebot |
 
-## ❓ Questions and answers
+## ❓ Questions
 
 <details>
 <summary><b>Does the agent change anything in the game?</b></summary>
@@ -273,14 +274,33 @@ See [Prices](https://www.evony-pronet.com/prices.html) on the website. The downl
 only with a dashboard account.
 </details>
 
-## 💬 Feedback and support
+## 💬 Feedback
 
 - 🐞 **Something does not work?** [Report a problem](https://github.com/ProNet-GH/ragebot-download/issues/new?template=bug.yml)
 - 💡 **An idea?** [Ask for something new](https://github.com/ProNet-GH/ragebot-download/issues/new?template=idea.yml)
 - 🔒 **Security problem?** [Report it privately](https://github.com/ProNet-GH/ragebot-download/security/advisories/new), never as a public issue
 - ✉️ **Hosting, prices or your account:** the [contact form](https://www.evony-pronet.com/contact.html) on the website
 
+## 🗂️ Project layout
+
+This repository is the download page, not the agent's code.
+
+| Folder or file | What it holds |
+|---|---|
+| [Releases](https://github.com/ProNet-GH/ragebot-download/releases) | the setup, its SHA-256 and the installation guide |
+| `README.md` | this page |
+| `CHANGELOG.md` | what changed in each version |
+| `SECURITY.md` | how to report a security problem |
+| `docs/images/` | the logo and the pictures on this page |
+| `.github/` | the feedback forms and the download counter |
+
+## 📝 Changelog
+
 What changed in each version: [CHANGELOG.md](CHANGELOG.md).
+
+## 📄 License
+
+All rights reserved. RagebotAgent is not open source.
 
 ---
 
