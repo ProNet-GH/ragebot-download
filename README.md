@@ -9,7 +9,8 @@ Automation for <i>Evony: The King's Return</i> (Evony TKR): rallies, gathering, 
 
 <p>
   <a href="https://github.com/ProNet-GH/ragebot-download/releases/latest"><img alt="Latest RagebotAgent version" src="https://img.shields.io/github/v/release/ProNet-GH/ragebot-download?label=RagebotAgent&style=flat-square&color=15803d"></a>
-  <a href="https://github.com/ProNet-GH/ragebot-download/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ProNet-GH/ragebot-download/total?style=flat-square&color=15803d"></a>
+  <a href="https://github.com/ProNet-GH/ragebot-download/releases"><img alt="Downloads of all versions" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ProNet-GH/ragebot-download/download-counts/total.json&style=flat-square&color=15803d"></a>
+  <a href="https://github.com/ProNet-GH/ragebot-download/releases"><img alt="Downloads of this version" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ProNet-GH/ragebot-download/download-counts/latest.json&style=flat-square&color=15803d"></a>
   <img alt="License: all rights reserved" src="https://img.shields.io/badge/license-all%20rights%20reserved-15803d?style=flat-square">
   <img alt="Platform: Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(64--bit)-15803d?style=flat-square">
   <a href="https://demo.evony-pronet.com"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-open-15803d?style=flat-square"></a>
