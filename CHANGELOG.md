@@ -2,6 +2,12 @@
 
 Every public version of **RagebotAgent**, newest first. Only the newest version can be downloaded: [download the newest version](https://github.com/ProNet-GH/ragebot-download/releases/latest). Older versions are listed on [Releases](https://github.com/ProNet-GH/ragebot-download/releases) for information only.
 
+## 10.22.0 - 2026-12-31
+
+**Added**
+- Records why Ragebot stopped: closed, crashed, not responding, ended from outside, or out of memory
+- Uninstalling asks whether to keep the settings and data or remove them too; both keys are always deleted
+
 ## 10.21.0 - 2026-12-24
 
 **Added**
