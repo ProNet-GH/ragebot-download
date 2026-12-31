@@ -186,8 +186,9 @@ if ("sha256:$((Get-FileHash $f).Hash)" -eq $a.digest) { Start-Process $f } else 
 
 - **Update:** from agent 10.15.78 on, we update it for you from the dashboard. An older agent: run the new setup once;
   your keys and settings stay.
-- **Uninstall:** Windows *Settings → Apps → Installed apps → RagebotAgent → Uninstall*. This also removes its
-  scheduled tasks and its firewall rules.
+- **Uninstall:** Windows *Settings → Apps → Installed apps → RagebotAgent → Uninstall*. You choose: keep your settings
+  and data for a later install, or remove them as well. Both keys are always deleted, and so are its scheduled tasks
+  and its firewall rules.
 
 ## 🧩 How it works
 
